@@ -1,0 +1,10 @@
+confluent-kafka[avro]==2.3.0
+avro-python3==1.10.2
+kafka-python==2.0.2
+fastavro==1.9.0
+requests==2.31.0
+streamlit==1.28.0
+plotly==5.18.0
+pandas==2.1.4
+numpy==1.26.2
+watchdog==3.0.0

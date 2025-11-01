@@ -1,0 +1,55 @@
+{
+  "namespace": "com.fraud.detection",
+  "type": "record",
+  "name": "Transaction",
+  "fields": [
+    {
+      "name": "transaction_id",
+      "type": "string",
+      "doc": "Unique transaction identifier"
+    },
+    {
+      "name": "user_id",
+      "type": "string",
+      "doc": "User identifier"
+    },
+    {
+      "name": "amount",
+      "type": "double",
+      "doc": "Transaction amount"
+    },
+    {
+      "name": "timestamp",
+      "type": "long",
+      "doc": "Transaction timestamp in epoch milliseconds"
+    },
+    {
+      "name": "merchant_id",
+      "type": "string",
+      "doc": "Merchant identifier"
+    },
+    {
+      "name": "location",
+      "type": "string",
+      "doc": "Transaction location"
+    },
+    {
+      "name": "device_id",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Device identifier (new field with backward compatibility)"
+    },
+    {
+      "name": "ip_address",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "IP address of the transaction (new field with backward compatibility)"
+    },
+    {
+      "name": "card_type",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Type of card used (credit/debit)"
+    }
+  ]
+}
